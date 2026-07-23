@@ -1,0 +1,2 @@
+# Minimal fixture for unit tests
+假期|0

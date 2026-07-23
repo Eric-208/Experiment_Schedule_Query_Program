@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="esqp.vcxproj" Id="66fcd5b2-5315-4ef4-9825-99dcc129b8fb" />
+</Solution>

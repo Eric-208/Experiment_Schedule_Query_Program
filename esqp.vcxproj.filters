@@ -1,0 +1,100 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="源文件">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="头文件">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="资源文件">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="utils">
+      <UniqueIdentifier>{5ae43ca4-a61b-4684-9601-55a01b3bae77}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="business_layer">
+      <UniqueIdentifier>{df66c20e-5a5d-4403-817a-c0cf2878d88f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="program_entry">
+      <UniqueIdentifier>{c9a25f92-9802-4c8a-861b-78c1c4934374}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="config">
+      <UniqueIdentifier>{83f0fabd-e60b-4eae-bd82-903e13c6eb73}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="data">
+      <UniqueIdentifier>{a1b2c3d4-e5f6-7890-abcd-ef1234567890}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="program_utils.c">
+      <Filter>utils</Filter>
+    </ClCompile>
+    <ClCompile Include="data_processing_utils.c">
+      <Filter>utils</Filter>
+    </ClCompile>
+    <ClCompile Include="input_utils.c">
+      <Filter>utils</Filter>
+    </ClCompile>
+    <ClCompile Include="get_group_num_business.c">
+      <Filter>business_layer</Filter>
+    </ClCompile>
+    <ClCompile Include="main.c">
+      <Filter>program_entry</Filter>
+    </ClCompile>
+    <ClCompile Include="print_exp_utils.c">
+      <Filter>utils</Filter>
+    </ClCompile>
+    <ClCompile Include="business_logic.c">
+      <Filter>business_layer</Filter>
+    </ClCompile>
+    <ClCompile Include="get_exp_stu_config.c">
+      <Filter>config</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="program_utils.h">
+      <Filter>utils</Filter>
+    </ClInclude>
+    <ClInclude Include="input_utils.h">
+      <Filter>utils</Filter>
+    </ClInclude>
+    <ClInclude Include="data_processing_utils.h">
+      <Filter>utils</Filter>
+    </ClInclude>
+    <ClInclude Include="get_group_num_business.h">
+      <Filter>business_layer</Filter>
+    </ClInclude>
+    <ClInclude Include="print_exp_utils.h">
+      <Filter>utils</Filter>
+    </ClInclude>
+    <ClInclude Include="business_logic.h">
+      <Filter>business_layer</Filter>
+    </ClInclude>
+    <ClInclude Include="program_config.h">
+      <Filter>config</Filter>
+    </ClInclude>
+    <ClInclude Include="get_exp_stu_config.h">
+      <Filter>config</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="README.md" />
+    <None Include="LICENSE" />
+    <None Include="data\experiments.txt">
+      <Filter>data</Filter>
+    </None>
+    <None Include="data\students.txt">
+      <Filter>data</Filter>
+    </None>
+    <None Include="data\schedule.txt">
+      <Filter>data</Filter>
+    </None>
+    <None Include="data\holidays.txt">
+      <Filter>data</Filter>
+    </None>
+  </ItemGroup>
+</Project>
